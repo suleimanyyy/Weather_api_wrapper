@@ -78,3 +78,12 @@ Enter city name: Kano
 
 # To test an invalid city, enter a deliberately incorrect city name:
 # The application should display a readable error message instead of exposing a raw Python traceback."# Weather_api_wrapper" 
+
+
+Internship
+
+This project was built during the remote forward deployed engineer internship at SkillMe. Each weekly milestone was reviewed and approved by the SkillMe team.
+
+SkillMeforward deployed engineer internship
+
+Verified Proof of Work: www.skill-me-intern.in/portfolio.html?student_id=4318

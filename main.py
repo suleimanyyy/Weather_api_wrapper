@@ -4,7 +4,7 @@ from api_client import ApiClient, ApiClientError
 def main():
     client = ApiClient()
 
-    city = input("Enter a city name: ").strip()
+    city = input("Hi, Enter a city name: ").strip()
 
     if not city:
         print("Please enter a valid city name.")
